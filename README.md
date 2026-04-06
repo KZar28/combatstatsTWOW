@@ -1,6 +1,7 @@
 # CombatStats - WoW 1.12 Addon
 
 A World of Warcraft addon for the 1.12 client that displays combat statistics in a movable window.
+Turtle WoW compatible.
 
 ![Sample1](./CombatStats/combatstats1.PNG)
 ![Sample2](./CombatStats/combatstats2.PNG)
@@ -13,9 +14,9 @@ A World of Warcraft addon for the 1.12 client that displays combat statistics in
   - Number of hits
   - Number of critical hits
   - Number of extra attacks gained
-  - Number of dodges
-  - Number of parries
-  - Number of blocks
+  - Number of dodges (performed by target)
+  - Number of parries (performed by target)
+  - Number of blocks (performed by target)
   - Total attacks
   - Miss percentage
 - **Position Memory**: Window position is saved between sessions
