@@ -1,0 +1,11 @@
+## Interface: 11200
+## Title: CombatStats
+## Author: YourName
+## Version: 1.0.0
+## Notes: Displays combat statistics including miss counts in a movable window
+## RequiredDeps: 
+## OptionalDeps: 
+## SavedVariables: CombatStatsDB
+
+CombatStats.lua
+CombatStats.xml
