@@ -2,8 +2,8 @@
 
 A World of Warcraft addon for the 1.12 client that displays combat statistics in a movable window.
 
-![Sample1](combatstats1.png)
-![Sample2](combatstats2.png)
+![Sample1](combatstats1.PNG)
+![Sample2](combatstats2.PNG)
 ## Features
 
 - **Movable Window**: Drag the title bar to position the window anywhere on screen
